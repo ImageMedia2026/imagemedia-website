@@ -587,6 +587,10 @@ function exportData(){
   /* SURF */
   if(window.IM && window.IM.SURF) out += 'window.IM.SURF = ' + JSON.stringify(window.IM.SURF, null, 2) + ';\n\n';
 
+  /* Preserve portfolio definitions in exported data. */
+  if(window.IM && window.IM.PORTFOLIO_CATS) out += 'window.IM.PORTFOLIO_CATS = ' + JSON.stringify(window.IM.PORTFOLIO_CATS) + ';\n';
+  if(window.IM && window.IM.PORTFOLIO_IMAGES) out += 'window.IM.PORTFOLIO_IMAGES = ' + JSON.stringify(window.IM.PORTFOLIO_IMAGES) + ';\n\n';
+
   /* EVENTS */
   out += 'window.IM.EVENTS = ' + JSON.stringify(state.events, null, 2) + ';\n\n';
 

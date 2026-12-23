@@ -8,7 +8,7 @@ var D=window.IM||{};
 var CDN=D.CDN||"";
 var $=function(s,c){return (c||document).querySelector(s);};
 var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));};
-var img=function(p,w){if(p&&p.indexOf("assets/")===0)return p;return CDN+p+"?format="+(w||1200)+"w";};
+var img=function(p,w){if(p&&p.indexOf("assets/images/sq-migration/")===0&&w&&w<=1000)return p.replace(/-2000w\./,"-900w.");if(p&&p.indexOf("assets/")===0)return p;return CDN+p+"?format="+(w||1200)+"w";};
 var page=document.body.getAttribute("data-page")||"home";
 var T=(window.I18N&&window.I18N.t)?window.I18N.t:function(k){return k;};
 
